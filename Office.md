@@ -1,3 +1,8 @@
+### Office sjabloon instructie
+https://support.microsoft.com/nl-nl/office/sjablonen-bewerken-b2cb7adb-aec2-429f-81fd-3d5bd33cf264
+
+
+
 ### Wat doet elke applicatie precies (niet alleen office troep) 
 
 Mocht je het gebruiken doe dan wel goed bewerken.
