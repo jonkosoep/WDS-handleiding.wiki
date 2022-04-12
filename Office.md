@@ -1,3 +1,45 @@
+### Wat doet elke applicatie precies (niet alleen office troep) 
+
+Mocht je het gebruiken doe dan wel goed bewerken.
+ 
+**Microsoft Teams **
+
+Met Teams kun je online vergaderen. Teams brengt vrijwel geen veiligheidsrisico met zich mee, updates dat gebeurt allemaal vanzelf. Teams is dus een erg makkelijke applicatie om te onderhouden. Hier hoeft dus eigenlijk niks mee te gebeuren 
+
+**Microsoft Office **
+
+Met behulp van Office heb je verschillende applicaties (Word, PowerPoint, Excel etc.) om bijvoorbeeld administratie te doen , presentaties te geven, of tabellen te creëren. 
+
+Het office pakket brengt een risico met zich mee dat er bestanden kunnen worden uitgevoerd bij het openen van een document. Dit heet een macro. Het kan worden verholpen door dit standaard uit te zetten. Voor de rest krijgt Office automatisch updates en is het dus veilig om mee te werken. 
+
+**Acrobat reader **
+
+Met Acrobat Reader kun je pdf’s openen en bewerken. 
+
+Acrobat Reader is ten alle opzichten veilig om te gebruiken. De Software wordt automatisch geüpdate door de verplichte software Adobe Creative Cloud. Hierin kunnen gebruikers hun licenties bekijken en updates installeren. 
+
+**Google Chrome **
+
+Chrome is een web browser. 
+
+Google Chrome is een veilige browser bij normaal gebruik. De veiligheid van de applicatie is intussen stukken verbeterd en Chrome is tegen veel virussen bestemd. Het is misschien wel slim om een aantal bekende kwaadaardige websites te blokkeren om de kans op malware te verminderen. 
+
+**Outlook **
+
+Outlook is een email applicatie. Deze applicatie zit overigens ook in het Office pakket 
+
+Outlook is niet goed beschermd tegen spam mailtjes, je kunt echter wel een spam filter instellen/aanmaken. Dit is noodzakelijk om een veilige werkomgeving te creëren. Outlook wordt ook automatisch geüpdatet. 
+
+**WinRAR **
+
+Met WinRAR kun je zip, RAR, z7 en nog veel meer bestanden openen. 
+
+Aan WinRAR zit geen enkel risico verbonden. Het enige nadeel is dat je de applicatie handmatig moet updaten. 
+
+**OneDrive **
+
+Je kunt via OneDrive bestanden in de cloud zetten, dit zodat je ze overal kunt gebruiken. Er zijn geen risico’s aan verbonden en het wordt automatisch geüpdatet. 
+
 ### Office installatie voor aangepaste xml config
 [start-officebedrijf.txt](https://github.com/jonkosoep/WDS-handleiding/files/8464821/start-officebedrijf.txt)
 
