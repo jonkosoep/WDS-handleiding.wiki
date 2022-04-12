@@ -45,6 +45,12 @@ Aan WinRAR zit geen enkel risico verbonden. Het enige nadeel is dat je de applic
 
 Je kunt via OneDrive bestanden in de cloud zetten, dit zodat je ze overal kunt gebruiken. Er zijn geen risico’s aan verbonden en het wordt automatisch geüpdatet. 
 
+### Batch script tutorial
+https://www.tutorialspoint.com/batch_script/index.htm
+
+### XML tutorial
+https://www.tutorialspoint.com/xml/index.htm
+
 ### Office installatie voor aangepaste xml config
 [start-officebedrijf.txt](https://github.com/jonkosoep/WDS-handleiding/files/8464821/start-officebedrijf.txt)
 
