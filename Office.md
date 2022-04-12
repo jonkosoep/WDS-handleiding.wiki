@@ -2,11 +2,11 @@
 
 Mocht je het gebruiken doe dan wel goed bewerken.
  
-**Microsoft Teams **
+***Microsoft Teams ***
 
 Met Teams kun je online vergaderen. Teams brengt vrijwel geen veiligheidsrisico met zich mee, updates dat gebeurt allemaal vanzelf. Teams is dus een erg makkelijke applicatie om te onderhouden. Hier hoeft dus eigenlijk niks mee te gebeuren 
 
-**Microsoft Office **
+***Microsoft Office ***
 
 Met behulp van Office heb je verschillende applicaties (Word, PowerPoint, Excel etc.) om bijvoorbeeld administratie te doen , presentaties te geven, of tabellen te creëren. 
 
