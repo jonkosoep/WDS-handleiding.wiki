@@ -2,15 +2,15 @@
 
 Mocht je het gebruiken doe dan wel goed bewerken.
  
-***Microsoft Teams ***
-
-Met Teams kun je online vergaderen. Teams brengt vrijwel geen veiligheidsrisico met zich mee, updates dat gebeurt allemaal vanzelf. Teams is dus een erg makkelijke applicatie om te onderhouden. Hier hoeft dus eigenlijk niks mee te gebeuren 
+Microsoft Teams 
+```
+Met Teams kun je online vergaderen. Teams brengt vrijwel geen veiligheidsrisico met zich mee, updates dat gebeurt allemaal vanzelf. Teams is dus een erg makkelijke applicatie om te onderhouden. Hier hoeft dus eigenlijk niks mee te gebeuren ```
 
 ***Microsoft Office ***
 
-Met behulp van Office heb je verschillende applicaties (Word, PowerPoint, Excel etc.) om bijvoorbeeld administratie te doen , presentaties te geven, of tabellen te creëren. 
+```Met behulp van Office heb je verschillende applicaties (Word, PowerPoint, Excel etc.) om bijvoorbeeld administratie te doen , presentaties te geven, of tabellen te creëren. 
 
-Het office pakket brengt een risico met zich mee dat er bestanden kunnen worden uitgevoerd bij het openen van een document. Dit heet een macro. Het kan worden verholpen door dit standaard uit te zetten. Voor de rest krijgt Office automatisch updates en is het dus veilig om mee te werken. 
+Het office pakket brengt een risico met zich mee dat er bestanden kunnen worden uitgevoerd bij het openen van een document. Dit heet een macro. Het kan worden verholpen door dit standaard uit te zetten. Voor de rest krijgt Office automatisch updates en is het dus veilig om mee te werken. ```
 
 **Acrobat reader **
 
